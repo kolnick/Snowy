@@ -35,5 +35,6 @@
 
         <!-- 系统功能插件 -->
         <module>snowy-plugin-sys</module>
+        <module>game-manager-biz</module>
     </modules>
 </project>

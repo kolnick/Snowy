@@ -101,7 +101,7 @@ import java.util.*;
  * @date 2021/10/9 14:24
  **/
 @Configuration
-@MapperScan(basePackages = {"vip.xiaonuo.**.mapper"})
+@MapperScan(basePackages = {"vip.xiaonuo.**.mapper","com.xxcm.game.manager.biz.**.mapper"})
 public class GlobalConfigure implements WebMvcConfigurer {
 
     @Resource

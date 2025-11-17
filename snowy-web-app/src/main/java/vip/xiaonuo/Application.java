@@ -30,12 +30,12 @@ import org.springframework.web.bind.annotation.RestController;
  */
 @Slf4j
 @RestController
-@SpringBootApplication
+@SpringBootApplication(scanBasePackages = {"vip.xiaonuo", "com.xxcm.game.manager.biz", "com.xxcm.game.manager.kafka"})
 public class Application {
 
     /* 解决druid 日志报错：discard long time none received connection:xxx */
     static {
-        System.setProperty("druid.mysql.usePingMethod","false");
+        System.setProperty("druid.mysql.usePingMethod", "false");
     }
 
     /**
